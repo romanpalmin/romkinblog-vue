@@ -9,11 +9,13 @@
 :root {
     --container: 1080px;
     --radius: 3px;
-    color-scheme: light dark;
 }
 
+/* color-scheme привязан к теме сайта, а не к системной: иначе при системной
+   тёмной теме браузер красит скроллбар/формы тёмными на светлой странице. */
 :root,
 :root[data-theme='light'] {
+    color-scheme: light;
     --bg: #faf9f6;
     --bg-raised: #ffffff;
     --text: #17181c;
@@ -27,6 +29,7 @@
 }
 
 :root[data-theme='dark'] {
+    color-scheme: dark;
     --bg: #121214;
     --bg-raised: #18181b;
     --text: #f3f2ee;
