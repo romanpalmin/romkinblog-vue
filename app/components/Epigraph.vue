@@ -83,6 +83,9 @@ withDefaults(defineProps<Props>(), {
         width: 100%;
         max-width: none;
         margin-left: 0;
+        /* На мобильном врезка во всю ширину, но с отступом только слева —
+           так она читается как эпиграф, а не как обычный абзац. */
+        padding-left: 40px;
     }
 }
 </style>
